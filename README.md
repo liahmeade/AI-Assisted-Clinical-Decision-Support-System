@@ -317,7 +317,7 @@ Johnson, A., Bulgarelli, L., Pollard, T., Celi, L. A., Horng, S., & Mark, R. (20
 Start the FastAPI application from the project root:
 
 ```bash
-uvicorn main:app --reload
+uvicorn main:app
 ```
 
 The application will be available at:
