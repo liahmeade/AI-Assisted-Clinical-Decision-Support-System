@@ -1,0 +1,6 @@
+concurrent_users,request_count,failure_count,median_response_time_ms,average_response_time_ms,min_response_time_ms,max_response_time_ms,p90_response_time_ms,p95_response_time_ms,p99_response_time_ms,requests_per_second,failures_per_second,failure_rate_pct
+10,587,0,13,39.7993,7.2275,1200.5667,65,180,630,4.92685,0,0
+25,1450,0,13,25.9456,6.4238,347.7930,47,120,230,12.1591,0,0
+50,2816,0,13,49.7054,6.4703,2057.8232,120,240,630,23.5694,0,0
+100,5342,0,15,56.7157,6.5267,1575.8743,180,280,560,44.7854,0,0
+200,6731,0,310,882.3944,6.5747,7870.5838,2300,3800,6100,56.2673,0,0

@@ -1,0 +1,37 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Runtime logs
+logs/
+*.log
+
+# Restricted MIMIC-IV-ED data
+data/mimic/
+
+# Local database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Test and development artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
